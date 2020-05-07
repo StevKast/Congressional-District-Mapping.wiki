@@ -1,5 +1,7 @@
 Welcome to the Congressional-District-Mapping wiki!
-
+# Software used
+* Python 3.6
+* Jupyter 4.1
 # Libraries Used
 * Necessary
   * CSV 
