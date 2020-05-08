@@ -58,4 +58,4 @@ Audience: Miami University students and faculty
 
 # Data Flow
 
-![Data Flow](https://drive.google.com/file/d/1fawSLx1MAbMsOMrT5GxD7FKD-uYtGdSl/view?usp=sharing)
+![Data Flow](wiki/Data Flow.jpg)
