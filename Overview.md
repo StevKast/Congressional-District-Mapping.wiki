@@ -1,5 +1,7 @@
 # Congressional-District-Mapping
 
+This repository is split into two parts: Data Analysis and Algorithm Development. The Data Analysis folder contains all data and Jupyter Notebooks that the team used to explore population data and geographic data. The notebooks are well commented so it will be easy to follow the research process. The Algorithm Development contains all of the iterations of the two algorithms and data that was used.
+
 ## Data Analysis
 
 To run the Romer Initial Data Exploration notebook in the Data Analysis 
