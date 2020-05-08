@@ -1,8 +1,36 @@
-Welcome to the Congressional-District-Mapping wiki!
-# Software used
+# Introduction
+
+Our project revolves around congressional districts and creating them in a fair and even way such that the american population is represented equally. Gerrymandering, the act of drawing congressional districts such that they present an advantage to a given political party, is an unfortunate byproduct of today’s political system. As such, we have been tasked with finding a way to draw these districts through an unbiased use of math and algorithms to ensure that each district fairly and equally represents the general population. 
+
+Purpose: To create unbiased congressional districts in Ohio through the use of algorithms
+
+Audience: Miami University students and faculty
+
+# Project Decomposition
+
+## Front-End
+* HTML
+* CSS
+* Bootstrap
+* Javascript
+
+## Back-End
+* PHP
+
+## Algorithms
+* Python
+
+## Data Analysis
+* Jupyter Notebooks
+* Python
+
+# Software Stack & Versions
+
+## Languages
 * Python 3.6
 * Jupyter 4.1
-# Libraries Used
+
+## Libraries
 * Necessary
   * CSV 
     * This library is used to read and write to CSV (comma seperated value) files.
