@@ -73,6 +73,8 @@ There have been three main iterations for this algorithm.
 
 3. `Splitline.py`: The third iteration had to address the ring-like splits in the second iteration. All tracts were ordered based on the single tract no matter where the district was. Because of this, we had to change how each district being split ordered its tracts before splitting. To do this, each large district would be ordered based on the four corners of the district itself. It was then split based on all four of those orders, and the shortest split was calculated. This made it possible to truly divide each district based on the shortest line possible, and made the districts look more natural. The result of this iteration was a great improvement. Some districts still had one or two tracts not attached, but overall the districts looked contiguous and compact.
 
+Issues: The main issues with this algorithm is some of the disconnected districts. Examples of this method online use density maps and so lines are always straight and approximate, whereas using granular tract data makes the districts more precise but more jagged.
+
 Author: Brian Fotheringham
 
 ## Obtaining Results
