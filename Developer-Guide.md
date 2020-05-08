@@ -74,7 +74,7 @@ All of the datafiles you need are in the repository but if you want to resource 
 3. Select Census Tracts for Select a layer type
 4. Click Submit
 5. Select Ohio for Select a State
-6. Inside the zip file you just downloaded, it will be tlp_2017_39_tract.shp
+6. Inside the zip file you just downloaded, it will be `tlp_2017_39_tract.shp`
 
 You will need to run the romer initial data discovery notebook to obtain the initial .csv files for the algorithms.
 
