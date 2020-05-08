@@ -1,3 +1,3 @@
 Welcome to the Congressional-District-Mapping wiki!
 
-The Developer Guide is on one page as well as information on navigating the repository in the other.
+"Developer Guide" and "Overview" tabs on the right will take you to developer notes and documentation, or the overview of the project itself.
